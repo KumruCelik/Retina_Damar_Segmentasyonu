@@ -1,0 +1,23 @@
+# Veri setleri
+data/*
+!data/bolme.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Ara çıktılar ve kullanılmayan modeller
+*.npy
+*_cikti.txt
+results/unet/*.keras
+!results/unet/unet_model_fives.keras
+
+# Belgeler ve yedekler
+*.docx
+*.pptx
+*.pdf
+*.bak
+*yedek*

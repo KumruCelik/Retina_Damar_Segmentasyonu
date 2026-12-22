@@ -1,0 +1,15 @@
+sinav,yontem,n,Dice,Duyarlilik,Ozgulluk,Dogruluk
+DRIVE test (36-40),klasik,5,0.6886,0.5591,0.9909,0.9347
+DRIVE test (36-40),unet,5,0.8236,0.8313,0.9733,0.9543
+STARE (20),klasik,20,0.6646,0.593,0.9803,0.9407
+STARE (20),unet,20,0.8286,0.9045,0.9679,0.9615
+FIVES test (200),klasik,200,0.4443,0.3231,0.9941,0.9349
+FIVES test (200),unet,200,0.8796,0.8651,0.991,0.9819
+  FIVES - Sağlıklı,klasik,50,0.4648,0.3366,0.9903,0.9198
+  FIVES - Sağlıklı,unet,50,0.8896,0.8791,0.9884,0.977
+  FIVES - Diyabetik retinopati,klasik,50,0.4347,0.3114,0.9949,0.9379
+  FIVES - Diyabetik retinopati,unet,50,0.8879,0.874,0.9918,0.9828
+  FIVES - Glokom,klasik,50,0.3337,0.2315,0.9967,0.9436
+  FIVES - Glokom,unet,50,0.8281,0.7873,0.9945,0.9848
+  FIVES - Yaşa bağlı sarı nokta (AMD),klasik,50,0.5441,0.4127,0.9944,0.9382
+  FIVES - Yaşa bağlı sarı nokta (AMD),unet,50,0.9127,0.9201,0.9892,0.9831
