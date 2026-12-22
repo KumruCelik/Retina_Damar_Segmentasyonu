@@ -17,10 +17,13 @@ Göz dibi (fundus) fotoğraflarında kan damarlarını iki yöntemle ayırıp ka
 | | | U-Net | 0.829 | 0.904 | 0.968 |
 | FIVES test | 200 | Klasik | 0.444 | 0.323 | 0.994 |
 | | | U-Net | 0.880 | 0.865 | 0.991 |
+| HRF | 6 | Klasik | 0.742 | 0.787 | 0.974 |
+| | | U-Net | 0.717 | 0.943 | 0.943 |
 
-U-Net, DRIVE ve FIVES eğitim görüntüleriyle eğitildi; STARE eğitimde hiç kullanılmadı.
+U-Net, DRIVE ve FIVES eğitim görüntüleriyle eğitildi; STARE ve HRF eğitimde hiç kullanılmadı.
 Klasik yöntemin eşiği yalnızca DRIVE eğitim görüntülerinde seçildi.
-Ayrıntılı tablo: `results/unet/unet_fives_sinavlar.csv`
+HRF'nin 6 görüntüsünde klasik yöntemin ortalama Dice'ı daha yüksek: U-Net daha çok damar buluyor ama daha çok yanlış alarm veriyor.
+Ayrıntılı tablolar: `results/unet/unet_fives_sinavlar.csv`, `results/hrf/hrf_metrikleri.csv`
 
 ## Kurulum
 
@@ -56,6 +59,7 @@ Uzman etiketi de yüklenirse metrikler hesaplanır. Eğitilmiş model depoda old
 | `unet_adim6_stare.py` | STARE üzerinde test |
 | `unet_adim7_cogaltma.py` | Veri artırma |
 | `unet_adim8_fives.py` | DRIVE + FIVES ile nihai eğitim ve bütün testler |
+| `unet_adim9_hrf.py` | HRF üzerinde test |
 | `arayuz.py` | Gradio arayüzü |
 
 ## Veri setleri
@@ -66,6 +70,7 @@ Veri setleri depoda yoktur. Eğitimi ve testleri çalıştırmak için kendi kay
 data/DRIVE/training/{images,1st_manual,mask}
 data/STARE/{images,labels-ah,labels-vk}
 data/FIVES/{train,test}/{Original,Ground truth}
+data/HRF/{images,manual1,mask}
 ```
 
 DRIVE'ın etiketli 20 görüntüsünün eğitim/test ayrımı `data/bolme.txt` dosyasındadır.

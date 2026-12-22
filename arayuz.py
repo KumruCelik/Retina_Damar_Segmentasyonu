@@ -83,6 +83,10 @@ if os.path.isdir(fives_test):
     for grup in "NDGA":
         ad = sorted(f for f in os.listdir(fives_test) if f.endswith(f"_{grup}.png"))[0]
         ornekler.append([os.path.join(fives_test, ad), os.path.join(FIVES_560, "test", "etiket", ad)])
+# HRF: eğitimde hiç kullanılmamış veri seti (unet_adim9_hrf.py ile küçültülmüş kopyalar)
+HRF_KUCUK = os.path.join(KLASOR, "data", "HRF_kucuk")
+ornekler += [[os.path.join(HRF_KUCUK, f"{a}.png"), os.path.join(HRF_KUCUK, f"{a}_etiket.png")]
+             for a in ("01_h", "02_dr", "01_g")]
 ornekler = [o for o in ornekler if all(os.path.exists(p) for p in o)]
 
 with gr.Blocks(title="Retina Damar Segmentasyonu") as uygulama:
@@ -100,7 +104,8 @@ with gr.Blocks(title="Retina Damar Segmentasyonu") as uygulama:
     sonuc = gr.Markdown()
     if ornekler:
         gr.Examples(ornekler, inputs=[foto_g, etiket_g],
-                    label="Hazır örnekler (DRIVE, STARE ve FIVES test görüntüleri; FIVES sırası: sağlıklı, diyabet, glokom, AMD)")
+                    label="Hazır örnekler: DRIVE, STARE, FIVES (sağlıklı, diyabet, glokom, AMD), "
+                          "HRF (sağlıklı, diyabet, glokom; eğitimde hiç kullanılmadı)")
     dugme.click(calistir, inputs=[foto_g, etiket_g], outputs=[orijinal, klasik_c, unet_c, sonuc])
 
 if __name__ == "__main__":
