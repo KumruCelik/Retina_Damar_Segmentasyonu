@@ -1,6 +1,8 @@
-# Veri setleri
+# Veri setleri (yalnızca lisansı açık olanlar depoda)
 data/*
 !data/bolme.txt
+!data/README.md
+!data/FIVES_560/
 
 # Python
 __pycache__/

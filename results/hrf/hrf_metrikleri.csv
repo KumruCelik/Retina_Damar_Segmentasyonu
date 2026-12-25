@@ -1,8 +1,0 @@
-goruntu,grup,klasik_Dice,klasik_Duyarlilik,klasik_Ozgulluk,unet_Dice,unet_Duyarlilik,unet_Ozgulluk
-01_h,Sağlıklı,0.7535,0.6472,0.9907,0.7872,0.8783,0.9535
-02_h,Sağlıklı,0.8068,0.7476,0.9863,0.8115,0.9285,0.9532
-01_dr,Diyabetik retinopati,0.6496,0.8604,0.955,0.6236,0.9504,0.9374
-02_dr,Diyabetik retinopati,0.7218,0.8186,0.9677,0.6955,0.9524,0.9435
-01_g,Glokom,0.7547,0.8291,0.9729,0.6745,0.9731,0.9328
-02_g,Glokom,0.767,0.8213,0.9732,0.708,0.9736,0.9351
-ortalama,,0.7422,0.7874,0.9743,0.7167,0.9427,0.9426
